@@ -26,7 +26,7 @@ var MouseObjectY
 function setup() {
   createCanvas(800,600); 
   //get random speed when game starts
-    for (var i = 0; i < 5; i++) {
+    for (var i = 0; i < 7; i++) {
         eXSpeeds[i] = Math.floor(Math.random() * (Math.floor(Math.random() * 5)) + 1);
         eYSpeeds[i] = Math.floor(Math.random() * (Math.floor(Math.random() * 5)) + 1);
         eXs[i] = getRandomNumber(500);
