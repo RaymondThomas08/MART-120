@@ -1,0 +1,15 @@
+body {
+  color: rgb(46, 0, 91);
+  font-family: 'Courier New', Courier, monospace;
+}
+
+.levels{
+    font-size: 20px;
+
+}
+
+#game{
+  position: relative;
+  width: 1200px;
+  height: 600px;
+}
